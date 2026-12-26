@@ -1,12 +1,12 @@
-![PP-1 packet processor: a chip that checks, forwards, rewrites or drops network packets](img/header.png)
+![Packet processor chip: checks every packet in hardware, then forwards, rewrites or drops it](img/header.png)
 
-# PP-1 packet processor
+# Packet processor chip (PP-1)
 
-A network packet processor designed from RTL to a final chip layout in TSMC 180 nm. It takes a packet in one byte at a time, checks it, and forwards it, rewrites it or drops it.
+A network packet processor in silicon, designed from RTL to final layout in TSMC 180 nm. Packets arrive one byte per clock. The chip has to verify the checksum, match the destination against its rules, and forward, rewrite or drop the packet, with no software involved. A rewritten packet leaves with a new, valid checksum.
 
 **[Interactive walkthrough](https://kkaziruk.github.io/pp1-packet-processor/)**: follow one packet through the chip, then watch the layout come together. Use the arrow keys or Space.
 
-Designed by Kevin Vuong, Solbee Kang and Zack Kazirukanyo (team "Delays or Dilly-Dallys") for Digital Integrated Circuits, CSE 30342, University of Notre Dame, Fall 2026. Project M27036.
+Designed by Kevin Vuong, Solbee Kang and Kaza-Zack Kazirukanyo (team "Delays or Dilly-Dallys") for Digital Integrated Circuits, CSE 30342, University of Notre Dame, Fall 2026. Project M27036.
 
 **Status:** design complete, tapeout planned for January 6, 2027. The chip has not been manufactured yet, so every number below comes from the design tools.
 
