@@ -46,7 +46,7 @@ RTL and simulation, synthesis and scan insertion (Genus), equivalence checking, 
 
 ## This repository
 
-The walkthrough website, built by Kaza-Zack Kazirukanyo with Three.js. The chip itself is the work of the whole team. It does not contain the RTL or the layout database.
+The walkthrough website, built by Kaza-Zack Kazirukanyo with Three.js. The chip itself is the work of the whole team. This repository does not contain the RTL or the layout database.
 
 ```bash
 python3 -m http.server    # then open http://localhost:8000
