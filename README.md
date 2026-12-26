@@ -1,3 +1,5 @@
+![PP-1 packet processor: a chip that checks, forwards, rewrites or drops network packets](img/header.png)
+
 # PP-1 packet processor
 
 A network packet processor designed from RTL to a final chip layout in TSMC 180 nm. It takes a packet in one byte at a time, checks it, and forwards it, rewrites it or drops it.
