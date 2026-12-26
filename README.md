@@ -46,7 +46,7 @@ RTL and simulation, synthesis and scan insertion (Genus), equivalence checking, 
 
 ## This repository
 
-The walkthrough website, built with Three.js. It does not contain the RTL or the layout database.
+The team's walkthrough website, built with Three.js. It does not contain the RTL or the layout database.
 
 ```bash
 python3 -m http.server    # then open http://localhost:8000
