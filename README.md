@@ -4,7 +4,7 @@
 
 A network packet processor in silicon, designed from RTL to final layout in TSMC 180 nm. Packets arrive one byte per clock. The chip has to verify the checksum, match the destination against its rules, and forward, rewrite or drop the packet, with no software involved. A rewritten packet leaves with a new, valid checksum.
 
-**[Interactive walkthrough](https://kkaziruk.github.io/pp1-packet-processor/)**: follow one packet through the chip, then watch the layout come together. Use the arrow keys or Space.
+**[Interactive walkthrough](https://kkaziruk.github.io/packet-processor-chip/)**: follow one packet through the chip, then watch the layout come together. Use the arrow keys or Space.
 
 Designed by Kevin Vuong, Solbee Kang and Kaza-Zack Kazirukanyo (team "Delays or Dilly-Dallys") for Digital Integrated Circuits, CSE 30342, University of Notre Dame, Fall 2026. Project M27036.
 
