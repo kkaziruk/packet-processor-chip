@@ -4,9 +4,11 @@
 
 **[Interactive walkthrough](https://kkaziruk.github.io/packet-processor-chip/)**: follow one packet through the chip, then watch the layout come together. Use the arrow keys or Space.
 
-This is a network packet processor chip I designed with Kevin Vuong and Solbee Kang. Packets come in one byte at a time. It checks each one, then forwards it, rewrites it or drops it. We took it from RTL to a final layout in TSMC 180 nm.
+This chip checks network packets. They come in one byte at a time. A packet that passes is sent on, with a new destination if a rule says so. A packet that fails is dropped. We took it from RTL to a final layout in TSMC 180 nm.
 
 Designed by Kevin Vuong, Solbee Kang and Kaza-Zack Kazirukanyo (team "Delays or Dilly-Dallys") for Digital Integrated Circuits, CSE 30342, University of Notre Dame, Fall 2026. Project M27036.
+
+**What I did (Kaza-Zack):** I proposed the packet router, and I did the physical design in Innovus and Virtuoso, from the floorplan to the final design-rule checks. I also built the walkthrough website.
 
 **Status:** design complete, tapeout planned for January 6, 2027. The chip has not been manufactured yet, so every number below comes from the design tools.
 
