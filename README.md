@@ -4,7 +4,7 @@
 
 **[Interactive walkthrough](https://kkaziruk.github.io/packet-processor-chip/)**: follow one packet through the chip, then watch the layout come together. Use the arrow keys or Space.
 
-This chip checks network packets. They come in one byte at a time. A packet that passes is sent on, with a new destination if a rule says so. A packet that fails is dropped. We took it from RTL to a final layout in TSMC 180 nm.
+This chip checks each network packet one byte at a time and drops any that break its rules. A rule can also send a packet to a new destination. We took it from RTL to a final layout in TSMC 180 nm.
 
 Designed by Kevin Vuong, Solbee Kang and Kaza-Zack Kazirukanyo (team "Delays or Dilly-Dallys") for Digital Integrated Circuits, CSE 30342, University of Notre Dame, Fall 2026. Project M27036.
 
